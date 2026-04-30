@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title> Transformation du texte</title>
+
+  <!-- p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    Transformation du texte
+  </header>
+  
+  <!-- 메인 영역 -->
+  <div id="main">
+
+    <!-- 좌측 컨트롤 -->
+    <div id="palette">
+      <div>
+        <small class="palette-title">Block</small>
+        <div class="palette-group" id="blockPalette"></div>
+      </div>
+  
+      <div>
+        <small class="palette-title">bg</small>
+        <div class="palette-group" id="bgPalette"></div>
+      </div>
+
+      <div>
+        <button id="saveBtn" title="Save PNG">
+        <img src="src/download.svg" alt="Download" width="24" height="24">
+      </button>
+      <small class="palette-title">PNG</small>
+      </div>
+      
+    </div>
+    <section class="work-area">
+       <!-- 캔버스 -->
+      <div id="container"><div id="canvas"></div> </div>   
+      <!-- 하단 입력 -->
+      <footer>
+      <textarea id="textInput" placeholder="Type your text..." rows="1"></textarea>
+      <button id="translateBtn">Translate</button>
+      </footer>
+    </section>
+    
+  </div>
+
+  
+
+  <!-- JS -->
+  <script src="sketch.js"></script>
+</body>
+</html>
